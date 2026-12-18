@@ -34,7 +34,7 @@ else:
         df = load_data(uploaded)
 
 st.sidebar.header("Filter Students")
-school_filter = st.sidebar.multisele
+school_filter = st.sidebar.multiselect(
     "School Type",
     options=df["School_Type"].unique(),
     default=df["School_Type"].unique()
