@@ -10,7 +10,7 @@ CSV_FILENAME = "StudentPerformanceFactors.csv"
 USER = "baradkrishna90-ops"
 REPO = "Analytics-Dashboard-"
 DOMAIN = "raw." + "githubusercontent.com"
-GITHUB_RAW_URL = f"https://raw. + githubusercontent.com/baradkrishna90-ops/Analytics-Dashboard-/main/StudentPerformanceFactors.csv"
+GITHUB_RAW_URL = f"https://raw.githubusercontent.com/baradkrishna90-ops/Analytics-Dashboard-/main/StudentPerformanceFactors.csv"
 
 
 
@@ -22,7 +22,7 @@ def load_data(source):
             df[col] = df[col].fillna("Unknown")
     return df
 
-if os.path.exists(CSV_FILENAME)
+if os.path.exists(CSV_FILENAME):
     df = load_data(CSV_FILENAME)
 else:
     try:
